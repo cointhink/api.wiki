@@ -1,12 +1,10 @@
-== new stack ==
+== 2017 stack ==
 
-client
- - elm
- - websocket
-  - single-line json
 
 server
  - nginx
+ - ? (receive single line json, auth, rate-limit per auth, push to redis queue)
  - redis
   - api queue
   - session key table
+
